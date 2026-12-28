@@ -3,11 +3,11 @@
 </h1>
 
 <h3>
-  I'm Shivam, building full-stack products from idea to deployment
+  I'm Shivam, Building full-stack products focused on clean architecture, speed, and usability from idea to deployment
 </h3>
 
 <p>
-  Open to full-time opportunities, freelance work, and product collaborations.
+  Available for full-time roles, freelance, and collaborations.
 </p>
 
 <p>
